@@ -1,0 +1,7 @@
+# Build configuration for code generation
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for:
+          - lib/**/*.dart
